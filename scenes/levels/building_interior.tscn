@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://cw88rel4qyvgo" path="res://scenes/props/entrance_door.tscn" id="3_3l3hg"]
 [ext_resource type="Script" uid="uid://cql7i44ptfpe8" path="res://scripts/camera/follow_camera.gd" id="3_367r3"]
 [ext_resource type="PackedScene" uid="uid://b5b3p5ij0l0yl" path="res://scenes/characters/player.tscn" id="3_sdyyc"]
+[ext_resource type="Script" uid="uid://dg4u35klvk3m4" path="res://fog/ground_fog.gd" id="6_ssgrm"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_ten1m"]
 material = ExtResource("2_o0gty")
@@ -67,3 +68,13 @@ look_offset = Vector3(0, 0, -7)
 
 [node name="Player" parent="." unique_id=713884024 instance=ExtResource("3_sdyyc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6616001, 0)
+
+[node name="GroundFog" type="Node3D" parent="Player" unique_id=1010510166]
+script = ExtResource("6_ssgrm")
+radius = 12.0
+edge_softness = 3.0
+resolution = 192
+fog_height = 0.33999999999999997
+lighting = 0.0
+disturb_mask = 4
+metadata/_custom_type_script = "uid://dg4u35klvk3m4"
